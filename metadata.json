@@ -1,0 +1,6 @@
+{
+  "name": "My Expense",
+  "description": "A clean, minimal personal expense tracker for managing daily expenses, monthly summaries, and local JSON backups.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
